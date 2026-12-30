@@ -10,7 +10,7 @@ export default function Login() {
   const navigate = useNavigate();
 
   const [email, setEmail] = useState("admin@example.com");
-  const [password, setPassword] = useState("password123");
+  const [password, setPassword] = useState("Password123");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
